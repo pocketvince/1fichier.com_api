@@ -20,3 +20,7 @@ root@pocketvince:~# 1fichier "https://1fichier.com/?abcde12345"
 https://www.makeareadme.com/
 
 https://1fichier.com/api.html
+
+## License
+
+MIT, see [LICENSE](LICENSE).
